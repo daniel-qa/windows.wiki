@@ -35,3 +35,5 @@ C:\>dir ^
 
 現在您將使用較高優先順序的連線作為預設連線。
 ```
+
+![](https://github.com/daniel-qa/windows/blob/main/PIC/win10%20%E7%B6%B2%E8%B7%AF%E4%BB%8B%E9%9D%A2%E5%84%AA%E5%85%88%E8%A8%AD%E5%AE%9A.png?raw=true)
