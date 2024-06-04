@@ -1,7 +1,4 @@
-# WSL（Windows Subsystem for Linux）
-
-
-## WSL（Windows Subsystem for Linux） [#](https://learn.microsoft.com/zh-tw/windows/wsl/basic-commands)
+# WSL（Windows Subsystem for Linux） [#](https://learn.microsoft.com/zh-tw/windows/wsl/basic-commands)
 
 WSL（Windows Subsystem for Linux）是在Windows上运行的，但它**提供了一个Linux环境**，所以使用 #!/bin/bash 是完全合适的。
 
