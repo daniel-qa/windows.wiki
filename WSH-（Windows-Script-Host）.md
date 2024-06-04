@@ -1,7 +1,5 @@
 # WSH （Windows Script Host）
 
-## WSH （Windows Script Host）
-
 **Windows Script Host（WSH）是微软提供的一种自动化任务的技术，用于在Windows操作系统中运行脚本。**
 
 主要支持 **VBScript 和 JScript**。以下是WSH的主要功能和用途：
