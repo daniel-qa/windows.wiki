@@ -49,3 +49,7 @@ driver.sleep(5000);
 driver.quit();
 
 ```
+
+* JS Debug
+
+Node.js自带了调试工具，你可以在命令行中执行 **node inspect your_file.js** 来进入调试模式。然后，你可以使用调试器命令来检查代码中的问题。
