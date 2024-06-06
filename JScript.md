@@ -4,7 +4,8 @@
 
 ```
 * 必要安裝
-npm install selenium-webdriver 指令需要在你的專案資料夾下運行。這將會在你的專案資料夾中安裝 selenium-webdriver 套件及其相依性，
+npm install selenium-webdriver 指令需要在你的專案資料夾下運行。
+這將會在你的專案資料夾中安裝 selenium-webdriver 套件及其相依性，
 ```
 JScript 是一種 Microsoft 的 JavaScript 實現，通常用於 Windows 平台上的腳本開發，包括網頁自動化測試。
 
