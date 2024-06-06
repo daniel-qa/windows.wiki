@@ -1,5 +1,9 @@
 # JScript
 
+[Selenium 使用 Node.js 開啟 Chrome, Edge, Firefox 做自動控制](https://blog.clarence.tw/2021/06/07/selenium-uses-node-js-to-open-chrome-edge-firefox-for-automatic-control/)
+
+
+
 JScript 是一種 Microsoft 的 JavaScript 實現，通常用於 Windows 平台上的腳本開發，包括網頁自動化測試。
 
 > node web_test.js
