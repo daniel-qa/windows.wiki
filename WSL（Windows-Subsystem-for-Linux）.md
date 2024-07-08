@@ -48,7 +48,9 @@ WSL 2的VHD文件通常位於Windows系統的以下路徑之一（這些路徑�
 上述路徑中的 * 處會根據你具體安裝的WSL發行版而異。
 ```
 
-* **%UserProfile%** 是一個Windows環境中的環境變量，指向當前用戶的用戶文件夾（User Profile）。具體來說，它指向了當前登錄用戶的個人文件夾路徑。
+* **%UserProfile%** 
+
+**%UserProfile%** 是一個Windows環境中的環境變量，指向當前用戶的用戶文件夾（User Profile）。具體來說，它指向了當前登錄用戶的個人文件夾路徑。
 
 在大多數情況下，%UserProfile% 對應到的路徑是：
 ```
