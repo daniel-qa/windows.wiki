@@ -1,5 +1,8 @@
 # 設定 IIS 的 Webroot 路徑
 
+
+![](https://github.com/daniel-qa/windows/blob/main/PIC/IIS_Webroot.png?raw=true)
+
 ## 使用 IIS 管理員圖形界面
 
 ### 1 .打開 IIS 管理員：
