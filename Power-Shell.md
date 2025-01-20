@@ -20,7 +20,7 @@ if ($drive) {
     Write-Host "Total Size: $([math]::round($totalSpace / 1GB, 2)) GB"
     Write-Host "Free Percent: $([math]::round($freePercent, 2))%"
 	
-    if ($freePercent -lt 99) {        
+    if ($freePercent -lt 10) {        
         Write-Host "Warning: C drive remaining space is less than 10%, please consider cleaning up disk space."
     }
 
