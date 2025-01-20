@@ -1,5 +1,7 @@
 # Power Shell
 
+腳本全部用英文，不要用中文，避免編碼問題
+
 * **Check_C_Drive_Space.ps1**
 
 ```
