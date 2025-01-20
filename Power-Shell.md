@@ -52,3 +52,12 @@ cd C:\Scripts
 ```
 .\Check_C_Drive_Space.ps1
 ```
+***
+
+* 查看及設定 Poser Shell 編碼
+
+```
+[Console]::OutputEncoding
+[Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+```
+
