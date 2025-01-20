@@ -2,7 +2,7 @@
 
 ## Power Shell
 
-### Check_C_Drive_Space.ps1
+* **Check_C_Drive_Space.ps1**
 
 ```
 # 獲取 C 槽磁碟資訊
@@ -36,6 +36,7 @@ if ($drive) {
 
 容錯處理：如果找不到 C 槽，也會提示用戶檢查。
 
+* **.ps1 是 PowerShell 腳本檔案的副檔名。這是執行 PowerShell 指令碼的標準格式，Windows 系統會識別這類檔案並用 PowerShell 運行它們。**
 
 ## [Bash Bcript](https://github.com/daniel-qa/windows/wiki/Bat-Script)
 
