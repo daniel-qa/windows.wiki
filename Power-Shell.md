@@ -6,15 +6,15 @@
 
 ```
 # 構建消息
-            $message = @{
-                msgtype = "text"
-                text = @{
-                    content = "警告: 磁碟 $($drive.Name) 剩餘空間僅為 $([math]::Round($freeSpacePercent, 2))%。請盡快處理。"
-                }
-            } | ConvertTo-Json -Depth 10 -Compress
+$message = @{
+    msgtype = "text"
+    text = @{
+        content = "警告: 磁碟 $($drive.Name) 剩餘空間僅為 $([math]::Round($freeSpacePercent, 2))%。請盡快處理。"
+	}
+    } | ConvertTo-Json -Depth 10 -Compress
 
-            # 發送到 DingTalk
-            Invoke-RestMethod -Uri $webhookUrl -Method Post -ContentType "application/json" -Body $message
+# 發送到 DingTalk
+Invoke-RestMethod -Uri $webhookUrl -Method Post -ContentType "application/json" -Body $message            
 ```
 
 ## 檢查磁碟空間
