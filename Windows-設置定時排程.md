@@ -31,9 +31,3 @@
 點擊 "下一步"，確認設定無誤後，點擊 "完成"。
 
 
-***
-
-* Poser Shell 叫出工作管理員
-```
-Start-Process "taskmgr.exe"
-```
