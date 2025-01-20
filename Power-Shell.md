@@ -15,18 +15,20 @@ if ($drive) {
     $freePercent = ($drive.Free / $totalSpace) * 100
 
     # 列印 C 槽資訊
-    Write-Host "名稱: $($drive.Name)"
-    Write-Host "可用空間: $([math]::round($drive.Free / 1GB, 2)) GB"
-    Write-Host "總大小: $([math]::round($totalSpace / 1GB, 2)) GB"
-    Write-Host "剩餘空間百分比: $([math]::round($freePercent, 2))%"
-
-    # 如果剩餘空間少於 10%，印出警告
-    if ($freePercent -lt 10) {
-        Write-Host "警告: C 槽剩餘空間少於 10%！請考慮清理磁碟空間。" -ForegroundColor Red
+    Write-Host "Disk Name: $($drive.Name)"
+    Write-Host "Free Space: $([math]::round($drive.Free / 1GB, 2)) GB"
+    Write-Host "Total Size: $([math]::round($totalSpace / 1GB, 2)) GB"
+    Write-Host "Free Percent: $([math]::round($freePercent, 2))%"
+	
+	if ($freePercent -lt 99) {        
+		Write-Host "Warning: C drive remaining space is less than 10%, please consider cleaning up disk space."
     }
-} else {
-    Write-Host "找不到 C 槽的磁碟資訊！請確認 C 槽是否存在。" -ForegroundColor Yellow
+
+}else {
+    #Write-Host "找不到 C 槽的磁碟資訊, 請確認 C 槽是否存在" 
+    Write-Host "Can't Find C Disk"
 }
+
 ```
 * 腳本說明：
 
