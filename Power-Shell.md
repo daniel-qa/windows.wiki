@@ -37,3 +37,18 @@ if ($drive) {
 * **.ps1 是 PowerShell 腳本檔案的副檔名。這是執行 PowerShell 指令碼的標準格式，Windows 系統會識別這類檔案並用 PowerShell 運行它們。**
 
 
+## 運行腳本
+
+將腳本文件存放在方便的位置，例如 C:\Scripts\Check_C_Drive_Space.ps1。
+
+* 打開 PowerShell，導航到腳本所在的文件夾：
+
+```
+cd C:\Scripts
+```
+
+* 運行腳本：
+
+```
+.\Check_C_Drive_Space.ps1
+```
