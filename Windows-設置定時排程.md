@@ -18,7 +18,7 @@
 
 ## 3 .設定操作：
 
-選擇 "啟動程式"，然後在 程式或腳本 欄位中輸入 PowerShell 路徑（通常是 C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe）。
+選擇 "啟動程式"，然後在 程式或腳本 欄位中輸入 PowerShell 路徑（通常是 **C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe**）。
 
 在 添加引數 欄位中，輸入您的 PowerShell 腳本（.ps1）的完整路徑，例如：
 
