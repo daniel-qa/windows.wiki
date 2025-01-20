@@ -61,3 +61,20 @@ cd C:\Scripts
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
 ```
 
+* PowerShell 中的比較運算符
+
+
+-lt 是 PowerShell 中的一個 比較運算符，表示 "less than"（小於）。
+
+在 PowerShell 中，您可以使用這些運算符來比較數值、字符串等。這些比較運算符用於條件判斷，像是 if 語句中，來確定某個條件是否成立。
+
+常見的比較運算符：
+
+```
+-eq: 等於 (Equal)
+-ne: 不等於 (Not Equal)
+-gt: 大於 (Greater Than)
+-lt: 小於 (Less Than)
+-ge: 大於或等於 (Greater Than or Equal)
+-le: 小於或等於 (Less Than or Equal)
+```
