@@ -4,7 +4,7 @@
 
 ## 將腳本設定為定時執行
 
-* [windows](https://github.com/daniel-qa/windows/wiki/Windows-%E8%A8%AD%E7%BD%AE%E5%AE%9A%E6%99%82%E6%8E%92%E7%A8%8B)
+* [Windows](https://github.com/daniel-qa/windows/wiki/Windows-%E8%A8%AD%E7%BD%AE%E5%AE%9A%E6%99%82%E6%8E%92%E7%A8%8B)
 
 使用任務計劃程序執行：
 
