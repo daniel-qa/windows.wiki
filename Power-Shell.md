@@ -17,6 +17,12 @@ $message = @{
 Invoke-RestMethod -Uri $webhookUrl -Method Post -ContentType "application/json" -Body $message            
 ```
 
+* **Depth 10 -Compress**
+
+**Depth:** 用來設置 JSON 轉換時的層級深度。這個參數確定了 JSON 對象的最大嵌套層數。默認值：-Depth 2，即最多支持兩層嵌套。
+
+**Compress:** 參數用來壓縮 JSON 輸出的格式，這意味著它會去除不必要的空格和換行符，從而使輸出的 JSON 字符串更加緊湊，並節省空間。
+
 ## 檢查磁碟空間
 
 * **Check_C_Drive_Space.ps1**
