@@ -1,6 +1,6 @@
 # 設定 IIS 的 SSL 憑證
 
-* 輸入 **inetmgr**，然後按 Enter 鍵即可開啟 IIS 管理員。
+* 1 .輸入 **inetmgr**，然後按 Enter 鍵即可開啟 IIS 管理員。
 
 
 在 IIS 管理員中，選擇您要啟用 HTTPS 的網站。
