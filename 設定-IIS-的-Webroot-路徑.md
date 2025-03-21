@@ -1,5 +1,6 @@
 # 設定 IIS 的 Webroot 路徑
 
+> 一般在這個位置 "C:\inetpub\wwwroot"
 
 ![](https://github.com/daniel-qa/windows/blob/main/PIC/IIS_Webroot.png?raw=true)
 
